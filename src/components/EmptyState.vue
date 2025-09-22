@@ -32,8 +32,8 @@ const emit = defineEmits<{
 <style scoped>
 .empty-state {
   text-align: center;
-  border: 2px dashed #ddd;
-  background: #fafafa;
+  background: none;
+  border: none;
 }
 
 .empty-content {
